@@ -142,13 +142,4 @@ smartmanutech/
 - Visualización operativa en tiempo real.
 - Base técnica para mantenimiento predictivo.
 
-## Mejoras futuras recomendadas
-
-- Entrenamiento real con dataset histórico industrial.
-- Feature store y versionado de modelos.
-- Paneles Power BI con DirectQuery o refresh programado.
-- Alertas por email, Teams o Telegram.
-- Trazabilidad completa con schema registry.
-- Airflow para orquestación de jobs batch.
-- Seguridad con OAuth2, TLS y gestión de secretos.
 
