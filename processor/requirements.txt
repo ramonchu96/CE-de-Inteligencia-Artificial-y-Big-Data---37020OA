@@ -1,0 +1,5 @@
+confluent-kafka==2.5.3
+cassandra-driver==3.29.1
+boto3==1.35.24
+tensorflow-cpu==2.17.0
+numpy==1.26.4
